@@ -1,0 +1,92 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+.virtualenv
+.conda
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+.sublime-project
+.sublime-workspace
+*.code-workspace
+.history
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Streamlit
+.streamlit/
+*.streamlit.app
+
+# Data and Cache
+*.sqlite
+*.db
+__pycache__
+*.cache
+.cache/
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Credentials and Secrets
+secrets.json
+credentials.json
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+
+# Node (if used for any frontend)
+node_modules/
+package-lock.json
+yarn.lock
